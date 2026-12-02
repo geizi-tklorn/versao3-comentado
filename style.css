@@ -1,0 +1,955 @@
+/* Variáveis de cores e estilos globais */
+/* Seleciona o elemento raiz (:root) do documento para declarar variáveis CSS globais reutilizáveis */
+:root {
+    /* Define a cor azul marinho principal da identidade visual */
+    --cor-primaria: #1e3a8a;     /* Azul Marinho */
+    /* Define um tom de azul mais escuro usado em estados de foco/hover e no rodapé */
+    --cor-primaria-esc: #172554; /* Azul Escuro (Hover) */
+    /* Define a cor laranja vibrante usada em botões de destaque e detalhes */
+    --cor-destaque: #f97316;     /* Laranja Ferramenta */
+    /* Define um tom de laranja mais escuro para o estado hover dos botões de destaque */
+    --cor-destaque-esc: #ea580c; /* Laranja Escuro (Hover) */
+    /* Define a cor de fundo principal (branco puro) */
+    --cor-fundo: #ffffff;
+    /* Define a cor de fundo alternativa (cinza bem claro) para intercalar seções */
+    --cor-fundo-alt: #f3f4f6;
+    /* Define a cor principal dos textos (cinza chumbo escuro para boa leitura) */
+    --cor-texto: #1f2937;
+    /* Define a cor secundária/suave dos textos (subtítulos e descrições) */
+    --cor-texto-suave: #6b7280;
+    /* Define o padrão de sombra suave aplicado aos cartões e elementos elevados */
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* Define o raio padrão de arredondamento das bordas (8 pixels) */
+    --raio: 8px;
+/* Fecha o bloco de declaração das variáveis globais (:root) */
+}
+
+/* Reset básico */
+/* Seletor universal (*) que aplica regras de padronização a todos os elementos da página */
+* {
+    /* Remove todas as margens externas padrão dos navegadores */
+    margin: 0;
+    /* Remove todos os preenchimentos internos padrão dos navegadores */
+    padding: 0;
+    /* Faz com que padding e border sejam incluídos no cálculo total de largura e altura */
+    box-sizing: border-box;
+    /* Define a família tipográfica padrão para todo o site */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+/* Fecha o bloco de reset universal */
+}
+
+/* Seleciona o elemento raiz <html> */
+html {
+    /* Ativa a rolagem suave ao clicar em links âncora (#inicio, #sobre, etc.) */
+    scroll-behavior: smooth;
+/* Fecha a regra do elemento html */
+}
+
+/* Seleciona o corpo principal (<body>) da página */
+body {
+    /* Aplica a cor de texto padrão definida na variável --cor-texto */
+    color: var(--cor-texto);
+    /* Aplica a cor de fundo branca definida na variável --cor-fundo */
+    background-color: var(--cor-fundo);
+    /* Define a altura da linha (espaçamento vertical entre linhas) como 1.6 vezes o tamanho da fonte */
+    line-height: 1.6;
+/* Fecha a regra do elemento body */
+}
+
+/* Classe utilitária .container para centralizar e limitar a largura do conteúdo */
+.container {
+    /* Define que o container ocupará 90% da largura disponível em telas menores */
+    width: 90%;
+    /* Limita a largura máxima do conteúdo a 1140 pixels em telas grandes */
+    max-width: 1140px;
+    /* Centraliza o container horizontalmente com margens automáticas nas laterais */
+    margin: 0 auto;
+/* Fecha a regra da classe .container */
+}
+
+/* Cabeçalho e Navegação */
+/* Estiliza a barra de cabeçalho (.cabecalho) */
+.cabecalho {
+    /* Aplica o fundo azul marinho principal ao cabeçalho */
+    background-color: var(--cor-primaria);
+    /* Define a cor branca para os textos dentro do cabeçalho */
+    color: #fff;
+    /* Adiciona espaçamento interno de 15px em cima e embaixo, e 0 nas laterais */
+    padding: 15px 0;
+    /* Mantém o cabeçalho fixo no topo da tela durante a rolagem (sticky) */
+    position: sticky;
+    /* Posiciona o cabeçalho exatamente no topo (0px) ao rolar */
+    top: 0;
+    /* Garante que o cabeçalho fique acima de outros elementos da página (camada 100) */
+    z-index: 100;
+    /* Aplica a sombra padrão abaixo do cabeçalho */
+    box-shadow: var(--sombra);
+/* Fecha a regra da classe .cabecalho */
+}
+
+/* Estiliza o container interno de navegação (.nav-container) */
+.nav-container {
+    /* Ativa o layout Flexbox para alinhar logo, menu e botão do carrinho na mesma linha */
+    display: flex;
+    /* Distribui os elementos com espaço máximo entre eles (extremidades e centro) */
+    justify-content: space-between;
+    /* Alinha todos os itens verticalmente ao centro */
+    align-items: center;
+/* Fecha a regra da classe .nav-container */
+}
+
+/* Estiliza o logotipo (.logo) */
+.logo {
+    /* Define a cor branca para o texto do logotipo */
+    color: #fff;
+    /* Remove o sublinhado padrão do link */
+    text-decoration: none;
+    /* Define o tamanho da fonte do logotipo como 1.4rem */
+    font-size: 1.4rem;
+    /* Usa Flexbox para alinhar o ícone e o texto do logotipo */
+    display: flex;
+    /* Alinha verticalmente o ícone e o texto ao centro */
+    align-items: center;
+    /* Cria um espaçamento de 6px entre o ícone e o texto */
+    gap: 6px;
+/* Fecha a regra da classe .logo */
+}
+
+/* Estiliza a lista não ordenada (<ul>) dentro do menu de navegação */
+.menu ul {
+    /* Remove os marcadores (bolinhas) padrão da lista */
+    list-style: none;
+    /* Exibe os itens do menu lado a lado usando Flexbox */
+    display: flex;
+    /* Define um espaçamento horizontal de 24px entre cada link do menu */
+    gap: 24px;
+/* Fecha a regra de .menu ul */
+}
+
+/* Estiliza os links (<a>) dentro do menu de navegação */
+.menu a {
+    /* Define a cor branca para os links do menu */
+    color: #fff;
+    /* Remove o sublinhado padrão dos links */
+    text-decoration: none;
+    /* Define o peso da fonte como semi-negrito (500) */
+    font-weight: 500;
+    /* Cria uma transição suave de 0.3s para a mudança de cor */
+    transition: color 0.3s;
+/* Fecha a regra de .menu a */
+}
+
+/* Estiliza o estado hover (ao passar o mouse) dos links do menu */
+.menu a:hover {
+    /* Muda a cor do texto do link para o laranja de destaque */
+    color: var(--cor-destaque);
+/* Fecha a regra de .menu a:hover */
+}
+
+/* Estiliza o botão hambúrguer de menu mobile (.menu-toggle) */
+.menu-toggle {
+    /* Oculta o botão por padrão em telas maiores (desktop) */
+    display: none;
+    /* Remove a cor de fundo padrão do botão */
+    background: none;
+    /* Remove a borda padrão do botão */
+    border: none;
+    /* Define a cor branca para o ícone hambúrguer */
+    color: #fff;
+    /* Define o tamanho do ícone como 1.6rem */
+    font-size: 1.6rem;
+    /* Muda o cursor do mouse para o ícone de mãozinha (clicável) */
+    cursor: pointer;
+/* Fecha a regra da classe .menu-toggle */
+}
+
+/* Estiliza o botão do carrinho de compras no cabeçalho (.btn-carrinho) */
+.btn-carrinho {
+    /* Aplica a cor de fundo laranja de destaque */
+    background-color: var(--cor-destaque);
+    /* Define a cor branca para o texto do botão */
+    color: #fff;
+    /* Remove a borda padrão */
+    border: none;
+    /* Adiciona preenchimento interno de 8px vertical e 16px horizontal */
+    padding: 8px 16px;
+    /* Arredonda os cantos usando o raio padrão (8px) */
+    border-radius: var(--raio);
+    /* Deixa o texto em negrito */
+    font-weight: bold;
+    /* Define o cursor como clicável */
+    cursor: pointer;
+    /* Suaviza as transições de cor de fundo (0.3s) e movimento vertical (0.2s) */
+    transition: background-color 0.3s, transform 0.2s;
+/* Fecha a regra da classe .btn-carrinho */
+}
+
+/* Estiliza o estado hover do botão do carrinho */
+.btn-carrinho:hover {
+    /* Escurece o fundo laranja ao passar o mouse */
+    background-color: var(--cor-destaque-esc);
+    /* Move o botão levemente para cima (-2px) criando efeito de elevação */
+    transform: translateY(-2px);
+/* Fecha a regra de .btn-carrinho:hover */
+}
+
+/* Botões Padrão */
+/* Classe base (.btn) compartilhada pelos botões de ação do site */
+.btn {
+    /* Permite definir padding e dimensões mantendo comportamento em linha */
+    display: inline-block;
+    /* Adiciona espaçamento interno de 12px vertical e 24px horizontal */
+    padding: 12px 24px;
+    /* Arredonda os cantos com o raio padrão */
+    border-radius: var(--raio);
+    /* Remove sublinhado caso a classe seja aplicada em tags <a> */
+    text-decoration: none;
+    /* Define peso da fonte semi-negrito (600) */
+    font-weight: 600;
+    /* Remove borda padrão */
+    border: none;
+    /* Define cursor clicável */
+    cursor: pointer;
+    /* Centraliza o texto dentro do botão */
+    text-align: center;
+    /* Suaviza as transições de cor de fundo e elevação */
+    transition: background-color 0.3s, transform 0.2s;
+/* Fecha a regra da classe .btn */
+}
+
+/* Estado hover genérico para botões com a classe .btn */
+.btn:hover {
+    /* Eleva o botão em 2 pixels ao passar o mouse */
+    transform: translateY(-2px);
+/* Fecha a regra de .btn:hover */
+}
+
+/* Modificador para botões primários (.btn-primario) */
+.btn-primario {
+    /* Define o fundo laranja de destaque */
+    background-color: var(--cor-destaque);
+    /* Define o texto branco */
+    color: #fff;
+/* Fecha a regra de .btn-primario */
+}
+
+/* Estado hover do botão primário */
+.btn-primario:hover {
+    /* Aplica o tom de laranja mais escuro */
+    background-color: var(--cor-destaque-esc);
+/* Fecha a regra de .btn-primario:hover */
+}
+
+/* Modificador para botões secundários vazados (.btn-secundario) */
+.btn-secundario {
+    /* Mantém o fundo transparente */
+    background-color: transparent;
+    /* Define o texto branco */
+    color: #fff;
+    /* Adiciona borda sólida branca de 2 pixels */
+    border: 2px solid #fff;
+/* Fecha a regra de .btn-secundario */
+}
+
+/* Estado hover do botão secundário */
+.btn-secundario:hover {
+    /* Preenche o fundo do botão com branco */
+    background-color: #fff;
+    /* Muda a cor do texto para o azul marinho principal */
+    color: var(--cor-primaria);
+/* Fecha a regra de .btn-secundario:hover */
+}
+
+/* Modificador para botões que devem ocupar 100% da largura disponível (.btn-bloco) */
+.btn-bloco {
+    /* Define largura total de 100% */
+    width: 100%;
+/* Fecha a regra de .btn-bloco */
+}
+
+/* Seção Hero (Apresentação) */
+/* Estiliza o banner principal de destaque (.hero) */
+.hero {
+    /* Cria um fundo degradê diagonal (135 graus) do azul primário para o azul escuro */
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-primaria-esc) 100%);
+    /* Define a cor branca para os textos da seção Hero */
+    color: #fff;
+    /* Adiciona espaçamento interno de 70px acima e abaixo */
+    padding: 70px 0;
+/* Fecha a regra da classe .hero */
+}
+
+/* Estiliza o grid interno da seção Hero (.hero-conteudo) */
+.hero-conteudo {
+    /* Ativa o CSS Grid Layout */
+    display: grid;
+    /* Divide o espaço em duas colunas de largura igual (1fr 1fr) */
+    grid-template-columns: 1fr 1fr;
+    /* Define um espaçamento de 40px entre a coluna de texto e a imagem */
+    gap: 40px;
+    /* Alinha verticalmente o conteúdo das duas colunas ao centro */
+    align-items: center;
+/* Fecha a regra de .hero-conteudo */
+}
+
+/* Estiliza o título principal (<h1>) dentro da seção Hero */
+.hero-texto h1 {
+    /* Define um tamanho de fonte grande e impactante (2.4rem) */
+    font-size: 2.4rem;
+    /* Reduz o espaçamento entre linhas para 1.2 para títulos grandes */
+    line-height: 1.2;
+    /* Adiciona margem inferior de 16px */
+    margin-bottom: 16px;
+/* Fecha a regra de .hero-texto h1 */
+}
+
+/* Estiliza o parágrafo descritivo (<p>) dentro da seção Hero */
+.hero-texto p {
+    /* Define o tamanho da fonte como 1.1rem */
+    font-size: 1.1rem;
+    /* Aplica um tom de branco levemente acinzentado para suavizar a leitura */
+    color: #e5e7eb;
+    /* Adiciona margem inferior de 28px antes dos botões */
+    margin-bottom: 28px;
+/* Fecha a regra de .hero-texto p */
+}
+
+/* Estiliza o container dos botões de ação na seção Hero (.hero-botoes) */
+.hero-botoes {
+    /* Alinha os botões lado a lado com Flexbox */
+    display: flex;
+    /* Define espaçamento de 15px entre os botões */
+    gap: 15px;
+    /* Permite que os botões quebrem linha em telas muito estreitas */
+    flex-wrap: wrap;
+/* Fecha a regra de .hero-botoes */
+}
+
+/* Estiliza a imagem ilustrativa dentro da seção Hero (.hero-imagem img) */
+.hero-imagem img {
+    /* Faz a imagem ocupar 100% da largura da sua coluna */
+    width: 100%;
+    /* Arredonda os cantos da imagem */
+    border-radius: var(--raio);
+    /* Aplica uma sombra pronunciada para destacar a imagem sobre o fundo azul */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+/* Fecha a regra de .hero-imagem img */
+}
+
+/* Seções Gerais */
+/* Classe padrão (.secao) para espaçamento vertical das seções do site */
+.secao {
+    /* Adiciona 70px de preenchimento superior e inferior */
+    padding: 70px 0;
+/* Fecha a regra da classe .secao */
+}
+
+/* Classe modificadora (.fundo-cinza) para alternar a cor de fundo das seções */
+.fundo-cinza {
+    /* Aplica o fundo cinza claro definido na variável --cor-fundo-alt */
+    background-color: var(--cor-fundo-alt);
+/* Fecha a regra da classe .fundo-cinza */
+}
+
+/* Estiliza os títulos principais de cada seção (.titulo-secao) */
+.titulo-secao {
+    /* Centraliza o texto do título */
+    text-align: center;
+    /* Define o tamanho da fonte como 2rem */
+    font-size: 2rem;
+    /* Aplica a cor azul marinho principal */
+    color: var(--cor-primaria);
+    /* Adiciona pequena margem inferior de 8px */
+    margin-bottom: 8px;
+/* Fecha a regra de .titulo-secao */
+}
+
+/* Estiliza os subtítulos explicativos abaixo dos títulos de seção (.subtitulo-secao) */
+.subtitulo-secao {
+    /* Centraliza o texto do subtítulo */
+    text-align: center;
+    /* Aplica a cor de texto suave (cinza médio) */
+    color: var(--cor-texto-suave);
+    /* Adiciona margem inferior de 40px antes do conteúdo da seção */
+    margin-bottom: 40px;
+/* Fecha a regra de .subtitulo-secao */
+}
+
+/* Sobre Nós */
+/* Estiliza a grade de cartões de diferenciais (.grid-diferenciais) */
+.grid-diferenciais {
+    /* Ativa o CSS Grid */
+    display: grid;
+    /* Cria colunas responsivas automáticas com largura mínima de 260px */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    /* Define espaçamento de 24px entre os cartões */
+    gap: 24px;
+/* Fecha a regra de .grid-diferenciais */
+}
+
+/* Estiliza cada cartão informativo de diferencial (.card-info) */
+.card-info {
+    /* Define fundo branco */
+    background: #fff;
+    /* Adiciona preenchimento interno de 30px */
+    padding: 30px;
+    /* Arredonda os cantos */
+    border-radius: var(--raio);
+    /* Aplica a sombra padrão */
+    box-shadow: var(--sombra);
+    /* Centraliza o conteúdo do cartão */
+    text-align: center;
+    /* Adiciona uma borda superior laranja de 4px como detalhe visual */
+    border-top: 4px solid var(--cor-destaque);
+/* Fecha a regra de .card-info */
+}
+
+/* Estiliza o ícone grande no topo de cada cartão informativo (.icone-info) */
+.icone-info {
+    /* Define tamanho grande de 2.5rem para o im/ícone */
+    font-size: 2.5rem;
+    /* Adiciona margem inferior de 12px */
+    margin-bottom: 12px;
+/* Fecha a regra de .icone-info */
+}
+
+/* Estiliza o título (<h3>) dentro dos cartões de diferenciais */
+.card-info h3 {
+    /* Adiciona margem inferior de 10px */
+    margin-bottom: 10px;
+    /* Aplica a cor azul marinho principal */
+    color: var(--cor-primaria);
+/* Fecha a regra de .card-info h3 */
+}
+
+/* Loja e Filtros */
+/* Estiliza a barra de botões de filtro de categorias (.filtros) */
+.filtros {
+    /* Usa Flexbox para alinhar os botões de filtro */
+    display: flex;
+    /* Centraliza os botões horizontalmente */
+    justify-content: center;
+    /* Define espaçamento de 12px entre os botões */
+    gap: 12px;
+    /* Adiciona margem inferior de 30px antes da grade de produtos */
+    margin-bottom: 30px;
+    /* Permite quebra de linha em telas pequenas */
+    flex-wrap: wrap;
+/* Fecha a regra de .filtros */
+}
+
+/* Estiliza cada botão individual de filtro (.btn-filtro) */
+.btn-filtro {
+    /* Adiciona preenchimento de 8px vertical e 20px horizontal */
+    padding: 8px 20px;
+    /* Define borda sólida de 2px na cor azul principal */
+    border: 2px solid var(--cor-primaria);
+    /* Mantém o fundo transparente quando inativo */
+    background: transparent;
+    /* Define a cor do texto como azul principal */
+    color: var(--cor-primaria);
+    /* Deixa o botão em formato de pílula (bordas bem arredondadas de 20px) */
+    border-radius: 20px;
+    /* Deixa o texto semi-negrito */
+    font-weight: 600;
+    /* Define cursor clicável */
+    cursor: pointer;
+    /* Suaviza todas as alterações visuais em 0.3s */
+    transition: all 0.3s;
+/* Fecha a regra de .btn-filtro */
+}
+
+/* Estiliza o botão de filtro quando possui a classe .ativo ou está sob hover */
+.btn-filtro.ativo,
+.btn-filtro:hover {
+    /* Preenche o fundo com a cor azul principal */
+    background-color: var(--cor-primaria);
+    /* Muda a cor do texto para branco */
+    color: #fff;
+/* Fecha a regra de .btn-filtro.ativo e :hover */
+}
+
+/* Estiliza a grade de produtos e serviços da loja (.grid-produtos) */
+.grid-produtos {
+    /* Ativa o CSS Grid */
+    display: grid;
+    /* Cria colunas automáticas responsivas com largura mínima de 250px */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    /* Define espaçamento de 24px entre os cartões */
+    gap: 24px;
+/* Fecha a regra de .grid-produtos */
+}
+
+/* Estiliza cada cartão de produto/serviço (.card-produto) */
+.card-produto {
+    /* Define fundo branco */
+    background: #fff;
+    /* Arredonda os cantos */
+    border-radius: var(--raio);
+    /* Esconde partes da imagem que ultrapassem os cantos arredondados */
+    overflow: hidden;
+    /* Aplica a sombra padrão */
+    box-shadow: var(--sombra);
+    /* Usa Flexbox em coluna para alinhar conteúdo e manter botões nivelados na base */
+    display: flex;
+    /* Organiza os filhos verticalmente */
+    flex-direction: column;
+    /* Suaviza o efeito de elevação ao passar o mouse */
+    transition: transform 0.3s;
+/* Fecha a regra de .card-produto */
+}
+
+/* Estado hover do cartão de produto */
+.card-produto:hover {
+    /* Eleva o cartão em 5 pixels ao passar o mouse */
+    transform: translateY(-5px);
+/* Fecha a regra de .card-produto:hover */
+}
+
+/* Estiliza a imagem no topo de cada cartão de produto (.card-produto img) */
+.card-produto img {
+    /* Faz a imagem ocupar 100% da largura do cartão */
+    width: 100%;
+    /* Fixa a altura da imagem em 180px para uniformidade visual */
+    height: 180px;
+    /* Corta e ajusta a imagem proporcionalmente sem distorcer */
+    object-fit: cover;
+/* Fecha a regra de .card-produto img */
+}
+
+/* Estiliza a área interna de texto e botão do cartão (.card-corpo) */
+.card-corpo {
+    /* Adiciona preenchimento interno de 20px */
+    padding: 20px;
+    /* Ativa Flexbox em coluna */
+    display: flex;
+    /* Organiza os elementos verticalmente */
+    flex-direction: column;
+    /* Faz o corpo crescer para ocupar toda a altura restante do cartão */
+    flex-grow: 1;
+/* Fecha a regra de .card-corpo */
+}
+
+/* Estiliza a etiqueta de categoria (.tag) padrão (Serviço) */
+.tag {
+    /* Permite definir largura ajustada ao conteúdo */
+    display: inline-block;
+    /* Define fundo azul bem claro */
+    background-color: #dbeafe;
+    /* Define texto azul marinho */
+    color: var(--cor-primaria);
+    /* Define tamanho de fonte pequeno (0.75rem) */
+    font-size: 0.75rem;
+    /* Deixa o texto em negrito */
+    font-weight: bold;
+    /* Adiciona preenchimento interno compacto (3px vertical, 10px horizontal) */
+    padding: 3px 10px;
+    /* Arredonda as bordas em formato de etiqueta */
+    border-radius: 12px;
+    /* Ajusta a largura exatamente ao tamanho do texto interno */
+    width: fit-content;
+    /* Adiciona margem inferior de 8px */
+    margin-bottom: 8px;
+/* Fecha a regra de .tag */
+}
+
+/* Modificador de cor para etiquetas de produtos físicos (.tag-produto) */
+.tag-produto {
+    /* Define fundo laranja bem claro */
+    background-color: #ffedd5;
+    /* Define texto laranja escuro */
+    color: var(--cor-destaque-esc);
+/* Fecha a regra de .tag-produto */
+}
+
+/* Estiliza o título (<h3>) do produto/serviço */
+.card-corpo h3 {
+    /* Define tamanho da fonte como 1.15rem */
+    font-size: 1.15rem;
+    /* Adiciona margem inferior de 8px */
+    margin-bottom: 8px;
+/* Fecha a regra de .card-corpo h3 */
+}
+
+/* Estiliza a descrição (<p>) do produto/serviço */
+.card-corpo p {
+    /* Define tamanho da fonte como 0.9rem */
+    font-size: 0.9rem;
+    /* Aplica cor de texto suave */
+    color: var(--cor-texto-suave);
+    /* Adiciona margem inferior de 16px */
+    margin-bottom: 16px;
+    /* Faz o parágrafo expandir para empurrar o preço e o botão para a base do cartão */
+    flex-grow: 1;
+/* Fecha a regra de .card-corpo p */
+}
+
+/* Estiliza a exibição do preço (.preco) */
+.preco {
+    /* Define fonte grande de 1.35rem */
+    font-size: 1.35rem;
+    /* Deixa o valor em negrito */
+    font-weight: bold;
+    /* Aplica a cor azul marinho principal */
+    color: var(--cor-primaria);
+    /* Adiciona margem inferior de 14px antes do botão de compra */
+    margin-bottom: 14px;
+/* Fecha a regra de .preco */
+}
+
+/* Simulador e Formulários */
+/* Estiliza os containers do simulador (.box-simulador) e do formulário de contato (.form-contato) */
+.box-simulador,
+.form-contato {
+    /* Limita a largura máxima a 600px para melhor leitura e preenchimento */
+    max-width: 600px;
+    /* Centraliza o formulário horizontalmente na página */
+    margin: 0 auto;
+    /* Define fundo branco */
+    background: #fff;
+    /* Adiciona preenchimento interno generoso de 32px */
+    padding: 32px;
+    /* Arredonda os cantos */
+    border-radius: var(--raio);
+    /* Aplica a sombra padrão */
+    box-shadow: var(--sombra);
+/* Fecha a regra de .box-simulador e .form-contato */
+}
+
+/* Estiliza cada grupo de campo de formulário (.campo-form) */
+.campo-form {
+    /* Adiciona espaçamento inferior de 18px entre os campos */
+    margin-bottom: 18px;
+/* Fecha a regra de .campo-form */
+}
+
+/* Estiliza os rótulos (<label>) dos campos de formulário */
+.campo-form label {
+    /* Faz o rótulo ocupar sua própria linha acima do input */
+    display: block;
+    /* Deixa o texto do rótulo semi-negrito */
+    font-weight: 600;
+    /* Adiciona pequena margem inferior de 6px */
+    margin-bottom: 6px;
+/* Fecha a regra de .campo-form label */
+}
+
+/* Estiliza inputs, caixas de seleção (select) e áreas de texto (textarea) */
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    /* Faz o campo ocupar 100% da largura do formulário */
+    width: 100%;
+    /* Adiciona preenchimento interno confortável de 12px */
+    padding: 12px;
+    /* Define borda cinza clara de 1px */
+    border: 1px solid #d1d5db;
+    /* Arredonda os cantos do campo */
+    border-radius: var(--raio);
+    /* Define o tamanho da fonte interna como 1rem */
+    font-size: 1rem;
+/* Fecha a regra de estilização dos inputs */
+}
+
+/* Estiliza o estado de foco (quando o usuário clica/digita no campo) */
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    /* Remove o contorno azul/preto padrão do navegador */
+    outline: none;
+    /* Destaca a borda do campo ativo com a cor azul principal */
+    border-color: var(--cor-primaria);
+/* Fecha a regra de foco dos inputs */
+}
+
+/* Estiliza a caixa de resultado exibida no simulador (.resultado-box) */
+.resultado-box {
+    /* Adiciona margem superior de 20px abaixo do botão calcular */
+    margin-top: 20px;
+    /* Adiciona preenchimento interno de 16px */
+    padding: 16px;
+    /* Aplica fundo azul bem suave */
+    background-color: #eff6ff;
+    /* Adiciona uma barra lateral esquerda de 4px na cor azul principal */
+    border-left: 4px solid var(--cor-primaria);
+    /* Arredonda levemente os cantos (4px) */
+    border-radius: 4px;
+/* Fecha a regra de .resultado-box */
+}
+
+/* Classe utilitária (.oculto) para esconder elementos via JavaScript */
+.oculto {
+    /* Oculta completamente o elemento da tela */
+    display: none;
+/* Fecha a regra da classe .oculto */
+}
+
+/* Estiliza a mensagem de retorno do formulário de contato (.feedback-msg) */
+.feedback-msg {
+    /* Adiciona margem superior de 15px */
+    margin-top: 15px;
+    /* Deixa o texto semi-negrito */
+    font-weight: 600;
+    /* Centraliza a mensagem */
+    text-align: center;
+/* Fecha a regra de .feedback-msg */
+}
+
+/* Modal do Carrinho */
+/* Estiliza o painel lateral deslizante do carrinho de compras (.modal-carrinho) */
+.modal-carrinho {
+    /* Fixa o painel em relação à janela do navegador */
+    position: fixed;
+    /* Alinha ao topo da tela */
+    top: 0;
+    /* Posiciona inicialmente fora da tela à direita (-100%) para ficar oculto */
+    right: -100%;
+    /* Define largura total em telas pequenas */
+    width: 100%;
+    /* Limita a largura máxima do painel lateral a 380px */
+    max-width: 380px;
+    /* Faz o painel ocupar 100% da altura da tela (viewport height) */
+    height: 100vh;
+    /* Define fundo branco */
+    background: #fff;
+    /* Aplica sombra à esquerda para separar o painel do restante da página */
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.2);
+    /* Garante que o carrinho fique sobreposto a tudo, inclusive ao cabeçalho (camada 200) */
+    z-index: 200;
+    /* Anima suavemente o deslizamento da direita para a esquerda em 0.3s */
+    transition: right 0.3s ease;
+    /* Ativa Flexbox em coluna */
+    display: flex;
+    /* Organiza os filhos verticalmente */
+    flex-direction: column;
+/* Fecha a regra de .modal-carrinho */
+}
+
+/* Classe aplicada via JavaScript (.aberto) para deslizar o carrinho para dentro da tela */
+.modal-carrinho.aberto {
+    /* Move a borda direita para 0, tornando o carrinho totalmente visível */
+    right: 0;
+/* Fecha a regra de .modal-carrinho.aberto */
+}
+
+/* Estiliza o container interno do conteúdo do carrinho (.carrinho-conteudo) */
+.carrinho-conteudo {
+    /* Ativa Flexbox em coluna */
+    display: flex;
+    /* Organiza topo, lista e rodapé verticalmente */
+    flex-direction: column;
+    /* Ocupa 100% da altura do modal */
+    height: 100%;
+    /* Adiciona preenchimento interno de 20px */
+    padding: 20px;
+/* Fecha a regra de .carrinho-conteudo */
+}
+
+/* Estiliza o cabeçalho superior do carrinho (.carrinho-topo) */
+.carrinho-topo {
+    /* Alinha o título e o botão fechar lado a lado */
+    display: flex;
+    /* Coloca o título na esquerda e o botão fechar na direita */
+    justify-content: space-between;
+    /* Alinha ambos verticalmente ao centro */
+    align-items: center;
+    /* Adiciona uma linha divisória cinza na parte inferior */
+    border-bottom: 1px solid #e5e7eb;
+    /* Adiciona espaçamento interno inferior de 12px */
+    padding-bottom: 12px;
+/* Fecha a regra de .carrinho-topo */
+}
+
+/* Estiliza o botão de fechar ('×') do carrinho (.btn-fechar) */
+.btn-fechar {
+    /* Remove fundo padrão */
+    background: none;
+    /* Remove borda padrão */
+    border: none;
+    /* Define tamanho grande de 1.8rem para o símbolo '×' */
+    font-size: 1.8rem;
+    /* Define cursor clicável */
+    cursor: pointer;
+    /* Aplica cor cinza suave */
+    color: var(--cor-texto-suave);
+/* Fecha a regra de .btn-fechar */
+}
+
+/* Estiliza a lista de itens dentro do carrinho (.lista-carrinho) */
+.lista-carrinho {
+    /* Remove marcadores da lista */
+    list-style: none;
+    /* Faz a lista ocupar todo o espaço vertical disponível entre topo e rodapé */
+    flex-grow: 1;
+    /* Adiciona barra de rolagem vertical caso haja muitos itens */
+    overflow-y: auto;
+    /* Adiciona espaçamento interno de 15px acima e abaixo */
+    padding: 15px 0;
+/* Fecha a regra de .lista-carrinho */
+}
+
+/* Estiliza cada linha de item adicionado no carrinho (.item-carrinho) */
+.item-carrinho {
+    /* Alinha informações do item e botão remover lado a lado */
+    display: flex;
+    /* Separa texto na esquerda e botão na direita */
+    justify-content: space-between;
+    /* Centraliza verticalmente */
+    align-items: center;
+    /* Adiciona espaçamento interno de 10px acima e abaixo */
+    padding: 10px 0;
+    /* Adiciona linha divisória sutil entre os itens */
+    border-bottom: 1px solid #f3f4f6;
+/* Fecha a regra de .item-carrinho */
+}
+
+/* Estiliza o botão 'Remover' de cada item do carrinho (.btn-remover) */
+.btn-remover {
+    /* Define fundo vermelho bem claro */
+    background: #fee2e2;
+    /* Define texto vermelho intenso */
+    color: #dc2626;
+    /* Remove borda */
+    border: none;
+    /* Adiciona preenchimento compacto (4px vertical, 8px horizontal) */
+    padding: 4px 8px;
+    /* Arredonda levemente os cantos (4px) */
+    border-radius: 4px;
+    /* Define cursor clicável */
+    cursor: pointer;
+    /* Define fonte menor (0.8rem) */
+    font-size: 0.8rem;
+/* Fecha a regra de .btn-remover */
+}
+
+/* Estiliza a área inferior do carrinho (.carrinho-rodape) */
+.carrinho-rodape {
+    /* Adiciona linha divisória superior */
+    border-top: 1px solid #e5e7eb;
+    /* Adiciona espaçamento interno superior de 15px */
+    padding-top: 15px;
+/* Fecha a regra de .carrinho-rodape */
+}
+
+/* Estiliza a linha que mostra 'Total:' e o valor (.total-linha) */
+.total-linha {
+    /* Alinha rótulo e valor lado a lado */
+    display: flex;
+    /* Empurra 'Total:' para a esquerda e o valor para a direita */
+    justify-content: space-between;
+    /* Define tamanho de fonte destacado (1.2rem) */
+    font-size: 1.2rem;
+    /* Adiciona margem inferior de 15px antes do botão finalizar */
+    margin-bottom: 15px;
+/* Fecha a regra de .total-linha */
+}
+
+/* Rodapé */
+/* Estiliza o rodapé institucional do site (.rodape) */
+.rodape {
+    /* Aplica o fundo azul marinho bem escuro */
+    background-color: var(--cor-primaria-esc);
+    /* Define cor cinza claro para os textos do rodapé */
+    color: #d1d5db;
+    /* Adiciona preenchimento superior de 50px */
+    padding-top: 50px;
+/* Fecha a regra de .rodape */
+}
+
+/* Estiliza a grade de colunas do rodapé (.rodape-grid) */
+.rodape-grid {
+    /* Ativa CSS Grid */
+    display: grid;
+    /* Cria colunas automáticas responsivas com largura mínima de 220px */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    /* Define espaçamento de 30px entre as colunas */
+    gap: 30px;
+    /* Adiciona preenchimento inferior de 30px antes da barra de copyright */
+    padding-bottom: 30px;
+/* Fecha a regra de .rodape-grid */
+}
+
+/* Estiliza os títulos (<h4>) das colunas do rodapé */
+.rodape h4 {
+    /* Define cor branca para os títulos do rodapé */
+    color: #fff;
+    /* Adiciona margem inferior de 12px */
+    margin-bottom: 12px;
+/* Fecha a regra de .rodape h4 */
+}
+
+/* Estiliza a barra inferior de direitos autorais (.rodape-copy) */
+.rodape-copy {
+    /* Aplica um tom de azul ainda mais escuro para contraste */
+    background-color: #0f172a;
+    /* Centraliza o texto de copyright */
+    text-align: center;
+    /* Adiciona preenchimento interno de 15px */
+    padding: 15px;
+    /* Define tamanho de fonte levemente menor (0.9rem) */
+    font-size: 0.9rem;
+/* Fecha a regra de .rodape-copy */
+}
+
+/* Responsividade (Celulares e Tablets) */
+/* Regra de mídia aplicada apenas em telas com largura máxima de 768px */
+@media (max-width: 768px) {
+    /* Exibe o botão hambúrguer do menu mobile */
+    .menu-toggle {
+        /* Altera de 'none' para 'block' tornando o botão visível */
+        display: block;
+    /* Fecha a regra de .menu-toggle no mobile */
+    }
+
+    /* Estiliza o menu de navegação em telas menores (.menu) */
+    .menu {
+        /* Esconde o menu por padrão até que seja clicado */
+        display: none;
+        /* Posiciona o menu de forma absoluta logo abaixo do cabeçalho */
+        position: absolute;
+        /* Alinha o topo do menu exatamente na base (100%) do cabeçalho */
+        top: 100%;
+        /* Alinha à borda esquerda da tela */
+        left: 0;
+        /* Faz o menu ocupar 100% da largura da tela */
+        width: 100%;
+        /* Define fundo azul escuro */
+        background-color: var(--cor-primaria-esc);
+        /* Adiciona preenchimento interno de 20px */
+        padding: 20px;
+    /* Fecha a regra de .menu no mobile */
+    }
+
+    /* Exibe o menu mobile quando a classe .ativo é adicionada pelo JavaScript */
+    .menu.ativo {
+        /* Torna o menu visível como bloco */
+        display: block;
+    /* Fecha a regra de .menu.ativo */
+    }
+
+    /* Ajusta a lista de links do menu no mobile (.menu ul) */
+    .menu ul {
+        /* Empilha os links verticalmente em coluna em vez de linha */
+        flex-direction: column;
+        /* Define espaçamento de 15px entre os links empilhados */
+        gap: 15px;
+    /* Fecha a regra de .menu ul no mobile */
+    }
+
+    /* Ajusta o layout da seção Hero em telas menores (.hero-conteudo) */
+    .hero-conteudo {
+        /* Muda de 2 colunas para apenas 1 coluna empilhada */
+        grid-template-columns: 1fr;
+        /* Centraliza os textos da seção Hero */
+        text-align: center;
+    /* Fecha a regra de .hero-conteudo no mobile */
+    }
+
+    /* Ajusta o alinhamento dos botões da seção Hero no mobile (.hero-botoes) */
+    .hero-botoes {
+        /* Centraliza os botões horizontalmente */
+        justify-content: center;
+    /* Fecha a regra de .hero-botoes no mobile */
+    }
+/* Fecha o bloco da media query @media (max-width: 768px) */
+}

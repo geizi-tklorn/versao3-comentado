@@ -1,0 +1,507 @@
+<!-- Define o tipo de documento como HTML5 -->
+<!DOCTYPE html>
+<!-- Inicia o elemento raiz do documento e define o idioma principal como Português do Brasil -->
+<html lang="pt-BR">
+<!-- Inicia a seção de cabeçalho com metadados e links externos (não visível na página) -->
+<head>
+    <!-- Define a codificação de caracteres como UTF-8 para suportar acentos e símbolos -->
+    <meta charset="UTF-8">
+    <!-- Configura a visualização para ser responsiva em dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Define o título da página que aparece na aba do navegador -->
+    <title>TKL Serviços | Reparos, Manutenção e Loja</title>
+    <!-- Importação do arquivo de estilos CSS -->
+    <!-- Vincula o arquivo externo de folha de estilos CSS para estilizar a página -->
+    <link rel="stylesheet" href="style.css">
+<!-- Fecha a seção de cabeçalho (head) -->
+</head>
+<!-- Inicia o corpo do documento, onde fica todo o conteúdo visível da página -->
+<body>
+
+    <!-- Cabeçalho e Menu de Navegação -->
+    <!-- Inicia a barra superior de cabeçalho do site -->
+    <header class="cabecalho">
+        <!-- Container centralizado que organiza os elementos da barra de navegação -->
+        <div class="container nav-container">
+            <!-- Link do logotipo que redireciona para a seção inicial -->
+            <a href="#inicio" class="logo">
+                <!-- Ícone de ferramenta do logotipo seguido pelo nome da empresa em destaque -->
+                <span class="logo-icone">🔧</span> TKL <strong>Serviços</strong>
+            <!-- Fecha o link do logotipo -->
+            </a>
+
+            <!-- Botão para abrir menu no celular -->
+            <!-- Botão hambúrguer exibido em telas menores para alternar o menu de navegação -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                <!-- Ícone de três linhas horizontais (menu hambúrguer) -->
+                ☰
+            <!-- Fecha o botão do menu móvel -->
+            </button>
+
+            <!-- Inicia a barra de navegação principal com links internos -->
+            <nav class="menu" id="menu">
+                <!-- Inicia a lista não ordenada de links do menu -->
+                <ul>
+                    <!-- Item de lista com link âncora para a seção Início -->
+                    <li><a href="#inicio">Início</a></li>
+                    <!-- Item de lista com link âncora para a seção Sobre Nós -->
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <!-- Item de lista com link âncora para a seção Loja e Serviços -->
+                    <li><a href="#loja">Loja e Serviços</a></li>
+                    <!-- Item de lista com link âncora para a seção Simulador -->
+                    <li><a href="#simulador">Simulador</a></li>
+                    <!-- Item de lista com link âncora para a seção Contato -->
+                    <li><a href="#contato">Contato</a></li>
+                <!-- Fecha a lista de links do menu -->
+                </ul>
+            <!-- Fecha o elemento de navegação -->
+            </nav>
+
+            <!-- Botão do Carrinho de Compras -->
+            <!-- Botão que abre o modal lateral do carrinho e exibe a quantidade de itens -->
+            <button class="btn-carrinho" id="abrir-carrinho">
+                <!-- Ícone de carrinho e span dinâmico que mostra o número de itens adicionados -->
+                🛒 Carrinho (<span id="contador-carrinho">0</span>)
+            <!-- Fecha o botão do carrinho -->
+            </button>
+        <!-- Fecha o container da navegação -->
+        </div>
+    <!-- Fecha o cabeçalho principal -->
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <!-- Inicia a seção de destaque principal (Hero) com ID para navegação -->
+    <section id="inicio" class="hero">
+        <!-- Container que alinha o texto e a imagem da seção Hero -->
+        <div class="container hero-conteudo">
+            <!-- Bloco que agrupa os textos e botões de chamada para ação -->
+            <div class="hero-texto">
+                <!-- Título principal (H1) destacando a proposta de valor da empresa -->
+                <h1>Soluções rápidas e seguras para os reparos da sua casa ou empresa.</h1>
+                <!-- Parágrafo descritivo detalhando os serviços e produtos oferecidos -->
+                <p>Da manutenção elétrica e hidráulica à venda de kits de ferramentas e peças de reposição. Conte com a equipe especializada da TKL Serviços.</p>
+                <!-- Grupo de botões de ação rápida -->
+                <div class="hero-botoes">
+                    <!-- Botão primário que leva diretamente à vitrine da loja e serviços -->
+                    <a href="#loja" class="btn btn-primario">Ver Loja e Serviços</a>
+                    <!-- Botão secundário que leva ao simulador de orçamento -->
+                    <a href="#simulador" class="btn btn-secundario">Simular Orçamento</a>
+                <!-- Fecha o grupo de botões -->
+                </div>
+            <!-- Fecha o bloco de texto da seção Hero -->
+            </div>
+            <!-- Bloco que contém a imagem ilustrativa da seção Hero -->
+            <div class="hero-imagem">
+                <!-- Imagem de um técnico realizando manutenção com texto alternativo para acessibilidade -->
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="Técnico realizando manutenção residencial">
+            <!-- Fecha o bloco da imagem -->
+            </div>
+        <!-- Fecha o container da seção Hero -->
+        </div>
+    <!-- Fecha a seção Hero -->
+    </section>
+
+    <!-- Seção 1: Sobre a Empresa -->
+    <!-- Inicia a seção institucional apresentando os diferenciais da empresa -->
+    <section id="sobre" class="secao">
+        <!-- Container centralizador do conteúdo da seção Sobre -->
+        <div class="container">
+            <!-- Título da seção (H2) -->
+            <h2 class="titulo-secao">Por que escolher a TKL Serviços?</h2>
+            <!-- Subtítulo explicativo da seção -->
+            <p class="subtitulo-secao">Compromisso com pontualidade, limpeza e garantia em cada atendimento.</p>
+            
+            <!-- Grade (grid) que organiza os cartões de diferenciais lado a lado -->
+            <div class="grid-diferenciais">
+                <!-- Primeiro cartão de diferencial: Atendimento Ágil -->
+                <div class="card-info">
+                    <!-- Ícone ilustrativo de raio -->
+                    <div class="icone-info">⚡</div>
+                    <!-- Título do primeiro diferencial -->
+                    <h3>Atendimento Ágil</h3>
+                    <!-- Descrição do primeiro diferencial -->
+                    <p>Equipes prontas para resolver emergências elétricas, vazamentos e pequenos consertos no mesmo dia.</p>
+                <!-- Fecha o primeiro cartão -->
+                </div>
+                <!-- Segundo cartão de diferencial: Garantia -->
+                <div class="card-info">
+                    <!-- Ícone ilustrativo de escudo -->
+                    <div class="icone-info">🛡️</div>
+                    <!-- Título do segundo diferencial -->
+                    <h3>Garantia de 90 Dias</h3>
+                    <!-- Descrição do segundo diferencial -->
+                    <p>Todos os nossos serviços e peças vendidas na loja possuem garantia total de qualidade.</p>
+                <!-- Fecha o segundo cartão -->
+                </div>
+                <!-- Terceiro cartão de diferencial: Loja Integrada -->
+                <div class="card-info">
+                    <!-- Ícone ilustrativo de caixa de ferramentas -->
+                    <div class="icone-info">🧰</div>
+                    <!-- Título do terceiro diferencial -->
+                    <h3>Loja Integrada</h3>
+                    <!-- Descrição do terceiro diferencial -->
+                    <p>Compre as peças ou pacotes de horas técnicas online e receba o profissional já equipado.</p>
+                <!-- Fecha o terceiro cartão -->
+                </div>
+            <!-- Fecha a grade de diferenciais -->
+            </div>
+        <!-- Fecha o container da seção Sobre -->
+        </div>
+    <!-- Fecha a seção Sobre -->
+    </section>
+
+    <!-- Seção 2: Loja Virtual (Produtos e Pacotes de Serviços) -->
+    <!-- Inicia a seção da loja virtual com fundo cinza para contraste visual -->
+    <section id="loja" class="secao fundo-cinza">
+        <!-- Container centralizador da loja virtual -->
+        <div class="container">
+            <!-- Título da seção da loja -->
+            <h2 class="titulo-secao">Loja Virtual & Pacotes</h2>
+            <!-- Subtítulo orientando o usuário a adicionar itens ao carrinho -->
+            <p class="subtitulo-secao">Adicione serviços técnicos ou kits de reparo ao seu carrinho.</p>
+
+            <!-- Botões de Filtro -->
+            <!-- Agrupamento de botões para filtrar os itens exibidos por categoria -->
+            <div class="filtros">
+                <!-- Botão de filtro ativo por padrão que exibe todos os itens -->
+                <button class="btn-filtro ativo" data-categoria="todos">Todos</button>
+                <!-- Botão de filtro para exibir apenas serviços técnicos -->
+                <button class="btn-filtro" data-categoria="servicos">Serviços Técnicos</button>
+                <!-- Botão de filtro para exibir apenas ferramentas e kits -->
+                <button class="btn-filtro" data-categoria="produtos">Ferramentas e Kits</button>
+            <!-- Fecha o bloco de botões de filtro -->
+            </div>
+
+            <!-- Grade de Produtos -->
+            <!-- Container em grade que lista os cartões de produtos e serviços -->
+            <div class="grid-produtos" id="lista-produtos">
+                <!-- Produto 1 -->
+                <!-- Cartão do primeiro item categorizado como serviço -->
+                <article class="card-produto" data-categoria="servicos">
+                    <!-- Imagem ilustrativa do serviço de reparo elétrico -->
+                    <img src="https://storage.googleapis.com/production-hostgator-brasil-v1-0-5/615/1314615/zvfTHkbL/feb268422c0945f996f059a9eca5f782" alt="Reparo Elétrico">
+                    <!-- Corpo do cartão contendo etiqueta, título, descrição, preço e botão -->
+                    <div class="card-corpo">
+                        <!-- Etiqueta identificando o item como Serviço -->
+                        <span class="tag">Serviço</span>
+                        <!-- Nome do serviço -->
+                        <h3>Revisão Elétrica Residencial</h3>
+                        <!-- Descrição detalhada do que está incluso no serviço -->
+                        <p>Troca de disjuntores, tomadas, chuveiros e verificação de quadro de força.</p>
+                        <!-- Valor formatado do serviço -->
+                        <div class="preco">R$ 140,00</div>
+                        <!-- Botão com atributos data-* para adicionar o item ao carrinho via JavaScript -->
+                        <button class="btn btn-primario btn-adicionar" data-nome="Revisão Elétrica Residencial" data-preco="140.00">
+                            <!-- Texto do botão de compra -->
+                            Adicionar ao Carrinho
+                        <!-- Fecha o botão de adicionar -->
+                        </button>
+                    <!-- Fecha o corpo do cartão -->
+                    </div>
+                <!-- Fecha o cartão do Produto 1 -->
+                </article>
+
+                <!-- Produto 2 -->
+                <!-- Cartão do segundo item categorizado como serviço -->
+                <article class="card-produto" data-categoria="servicos">
+                    <!-- Imagem ilustrativa do serviço de reparo hidráulico -->
+                    <img src="img/reparos.jpg" alt="Reparo Hidráulico">
+                    <!-- Corpo do cartão com informações do serviço hidráulico -->
+                    <div class="card-corpo">
+                        <!-- Etiqueta identificando o item como Serviço -->
+                        <span class="tag">Serviço</span>
+                        <!-- Nome do serviço -->
+                        <h3>Reparo Hidráulico Completo</h3>
+                        <!-- Descrição detalhada do serviço hidráulico -->
+                        <p>Conserto de vazamentos em torneiras, registros, sifões e caixas acopladas.</p>
+                        <!-- Valor formatado do serviço -->
+                        <div class="preco">R$ 120,00</div>
+                        <!-- Botão com dados do item para inserção no carrinho -->
+                        <button class="btn btn-primario btn-adicionar" data-nome="Reparo Hidráulico Completo" data-preco="120.00">
+                            <!-- Texto do botão de compra -->
+                            Adicionar ao Carrinho
+                        <!-- Fecha o botão de adicionar -->
+                        </button>
+                    <!-- Fecha o corpo do cartão -->
+                    </div>
+                <!-- Fecha o cartão do Produto 2 -->
+                </article>
+
+                <!-- Produto 3 -->
+                <!-- Cartão do terceiro item categorizado como produto -->
+                <article class="card-produto" data-categoria="produtos">
+                    <!-- Imagem ilustrativa da maleta de ferramentas -->
+                    <img src="img/Bolsa Ferramentas.jpg" alt="Maleta de Ferramentas">
+                    <!-- Corpo do cartão com informações da maleta -->
+                    <div class="card-corpo">
+                        <!-- Etiqueta identificando o item como Produto -->
+                        <span class="tag tag-produto">Produto</span>
+                        <!-- Nome do produto -->
+                        <h3>Maleta Kit Reparos 45 Peças</h3>
+                        <!-- Descrição dos itens contidos na maleta -->
+                        <p>Chaves de fenda, alicate, martelo, trena e nível para emergências domésticas.</p>
+                        <!-- Valor formatado do produto -->
+                        <div class="preco">R$ 189,90</div>
+                        <!-- Botão com dados do produto para inserção no carrinho -->
+                        <button class="btn btn-primario btn-adicionar" data-nome="Maleta Kit Reparos 45 Peças" data-preco="189.90">
+                            <!-- Texto do botão de compra -->
+                            Adicionar ao Carrinho
+                        <!-- Fecha o botão de adicionar -->
+                        </button>
+                    <!-- Fecha o corpo do cartão -->
+                    </div>
+                <!-- Fecha o cartão do Produto 3 -->
+                </article>
+
+                <!-- Produto 4 -->
+                <!-- Cartão do quarto item categorizado como produto -->
+                <article class="card-produto" data-categoria="produtos">
+                    <!-- Imagem ilustrativa da parafusadeira sem fio -->
+                    <img src="img/Parafusadeira.jpg" alt="Parafusadeira sem fio">
+                    <!-- Corpo do cartão com informações da parafusadeira -->
+                    <div class="card-corpo">
+                        <!-- Etiqueta identificando o item como Produto -->
+                        <span class="tag tag-produto">Produto</span>
+                        <!-- Nome do produto -->
+                        <h3>Parafusadeira/Furadeira 12V</h3>
+                        <!-- Descrição técnica e acessórios inclusos -->
+                        <p>Bateria de lítio recarregável com maleta e conjunto de brocas incluso.</p>
+                        <!-- Valor formatado do produto -->
+                        <div class="preco">R$ 259,00</div>
+                        <!-- Botão com dados do produto para inserção no carrinho -->
+                        <button class="btn btn-primario btn-adicionar" data-nome="Parafusadeira/Furadeira 12V" data-preco="259.00">
+                            <!-- Texto do botão de compra -->
+                            Adicionar ao Carrinho
+                        <!-- Fecha o botão de adicionar -->
+                        </button>
+                    <!-- Fecha o corpo do cartão -->
+                    </div>
+                <!-- Fecha o cartão do Produto 4 -->
+                </article>
+            <!-- Fecha a grade de produtos -->
+            </div>
+        <!-- Fecha o container da loja -->
+        </div>
+    <!-- Fecha a seção da loja -->
+    </section>
+
+    <!-- Seção 3: Simulador de Orçamento -->
+    <!-- Inicia a seção interativa para cálculo estimado de serviços -->
+    <section id="simulador" class="secao">
+        <!-- Container centralizador do simulador -->
+        <div class="container">
+            <!-- Título da seção do simulador -->
+            <h2 class="titulo-secao">Simulador de Orçamento Rápido</h2>
+            <!-- Subtítulo explicando a funcionalidade do simulador -->
+            <p class="subtitulo-secao">Calcule uma estimativa imediata para visitas técnicas personalizadas.</p>
+
+            <!-- Caixa que contém os campos de entrada do simulador -->
+            <div class="box-simulador">
+                <!-- Grupo de campo para seleção da especialidade técnica -->
+                <div class="campo-form">
+                    <!-- Rótulo associado ao campo de seleção de serviço -->
+                    <label for="tipo-servico">Tipo de Especialidade:</label>
+                    <!-- Menu suspenso com as especialidades e seus respectivos valores por hora -->
+                    <select id="tipo-servico">
+                        <!-- Opção 1: Marido de aluguel a R$ 80/hora -->
+                        <option value="80">Marido de Aluguel / Montagem (R$ 80/hora)</option>
+                        <!-- Opção 2: Eletricista a R$ 110/hora -->
+                        <option value="110">Eletricista Especializado (R$ 110/hora)</option>
+                        <!-- Opção 3: Encanador a R$ 100/hora -->
+                        <option value="100">Encanador / Hidráulica (R$ 100/hora)</option>
+                        <!-- Opção 4: Pintura a R$ 95/hora -->
+                        <option value="95">Pintura e Pequenas Reformas (R$ 95/hora)</option>
+                    <!-- Fecha o menu suspenso de especialidades -->
+                    </select>
+                <!-- Fecha o grupo de campo de especialidade -->
+                </div>
+
+                <!-- Grupo de campo para informar a quantidade de horas estimadas -->
+                <div class="campo-form">
+                    <!-- Rótulo associado ao campo numérico de horas -->
+                    <label for="horas-estimadas">Tempo estimado de serviço (horas):</label>
+                    <!-- Campo numérico com valor mínimo 1, máximo 24 e valor inicial 2 -->
+                    <input type="number" id="horas-estimadas" min="1" max="24" value="2">
+                <!-- Fecha o grupo de campo de horas -->
+                </div>
+
+                <!-- Grupo de campo para selecionar a urgência do atendimento -->
+                <div class="campo-form">
+                    <!-- Rótulo associado ao seletor de urgência -->
+                    <label for="urgencia">Tipo de Atendimento:</label>
+                    <!-- Menu suspenso com multiplicadores de preço conforme a urgência -->
+                    <select id="urgencia">
+                        <!-- Opção padrão sem acréscimo (multiplicador 1) -->
+                        <option value="1">Agendado (Horário Comercial - Sem acréscimo)</option>
+                        <!-- Opção urgente com acréscimo de 30% (multiplicador 1.3) -->
+                        <option value="1.3">Urgente / Mesmo Dia (+30%)</option>
+                    <!-- Fecha o menu suspenso de urgência -->
+                    </select>
+                <!-- Fecha o grupo de campo de urgência -->
+                </div>
+
+                <!-- Botão que dispara o cálculo da estimativa via JavaScript -->
+                <button type="button" id="btn-calcular" class="btn btn-primario btn-bloco">Calcular Estimativa</button>
+
+                <!-- Caixa inicialmente oculta onde o resultado do cálculo será exibido -->
+                <div id="resultado-simulacao" class="resultado-box oculto">
+                    <!-- Resultado inserido via JavaScript -->
+                <!-- Fecha a caixa de resultado -->
+                </div>
+            <!-- Fecha a caixa do simulador -->
+            </div>
+        <!-- Fecha o container do simulador -->
+        </div>
+    <!-- Fecha a seção do simulador -->
+    </section>
+
+    <!-- Seção 4: Contato e Agendamento -->
+    <!-- Inicia a seção de contato com fundo cinza -->
+    <section id="contato" class="secao fundo-cinza">
+        <!-- Container centralizador da seção de contato -->
+        <div class="container">
+            <!-- Título da seção de contato -->
+            <h2 class="titulo-secao">Fale Conosco</h2>
+            <!-- Subtítulo convidando o usuário a enviar uma mensagem -->
+            <p class="subtitulo-secao">Precisa de um atendimento sob medida? Envie sua mensagem.</p>
+
+            <!-- Formulário de contato com validação personalizada via JavaScript (novalidate) -->
+            <form id="form-contato" class="form-contato" novalidate>
+                <!-- Grupo de campo para o nome completo -->
+                <div class="campo-form">
+                    <!-- Rótulo do campo nome -->
+                    <label for="nome">Nome Completo *</label>
+                    <!-- Campo de texto obrigatório para o nome -->
+                    <input type="text" id="nome" placeholder="Ex: João da Silva" required>
+                <!-- Fecha o grupo do campo nome -->
+                </div>
+
+                <!-- Grupo de campo para o endereço de e-mail -->
+                <div class="campo-form">
+                    <!-- Rótulo do campo e-mail -->
+                    <label for="email">E-mail *</label>
+                    <!-- Campo de e-mail obrigatório com validação de formato -->
+                    <input type="email" id="email" placeholder="Ex: joao@email.com" required>
+                <!-- Fecha o grupo do campo e-mail -->
+                </div>
+
+                <!-- Grupo de campo para o telefone ou WhatsApp -->
+                <div class="campo-form">
+                    <!-- Rótulo do campo telefone -->
+                    <label for="telefone">Telefone / WhatsApp *</label>
+                    <!-- Campo telefônico obrigatório -->
+                    <input type="tel" id="telefone" placeholder="Ex: (11) 99999-9999" required>
+                <!-- Fecha o grupo do campo telefone -->
+                </div>
+
+                <!-- Grupo de campo para a mensagem detalhada -->
+                <div class="campo-form">
+                    <!-- Rótulo da área de texto da mensagem -->
+                    <label for="mensagem">Descreva o problema ou pedido *</label>
+                    <!-- Área de texto multilinha obrigatória -->
+                    <textarea id="mensagem" rows="4" placeholder="Conte-nos o que precisa ser reparado..." required></textarea>
+                <!-- Fecha o grupo do campo mensagem -->
+                </div>
+
+                <!-- Botão de envio do formulário -->
+                <button type="submit" class="btn btn-primario btn-bloco">Enviar Solicitação</button>
+                <!-- Parágrafo destinado a exibir mensagens de sucesso ou erro após o envio -->
+                <p id="feedback-form" class="feedback-msg"></p>
+            <!-- Fecha o formulário de contato -->
+            </form>
+        <!-- Fecha o container da seção de contato -->
+        </div>
+    <!-- Fecha a seção de contato -->
+    </section>
+
+    <!-- Modal Lateral do Carrinho de Compras -->
+    <!-- Painel lateral (drawer) para visualização e gerenciamento do carrinho de compras -->
+    <aside class="modal-carrinho" id="modal-carrinho">
+        <!-- Container interno do conteúdo do carrinho -->
+        <div class="carrinho-conteudo">
+            <!-- Cabeçalho do modal do carrinho com título e botão de fechar -->
+            <div class="carrinho-topo">
+                <!-- Título do modal do carrinho -->
+                <h3>Seu Carrinho</h3>
+                <!-- Botão com símbolo "×" para fechar o modal do carrinho -->
+                <button id="fechar-carrinho" class="btn-fechar">&times;</button>
+            <!-- Fecha o cabeçalho do carrinho -->
+            </div>
+            
+            <!-- Lista dinâmica onde os itens adicionados ao carrinho serão renderizados -->
+            <ul id="itens-carrinho" class="lista-carrinho">
+                <!-- Mensagem padrão exibida quando não há itens no carrinho -->
+                <li class="carrinho-vazio">Seu carrinho está vazio.</li>
+            <!-- Fecha a lista de itens do carrinho -->
+            </ul>
+
+            <!-- Rodapé do carrinho com o valor total e botão de finalização -->
+            <div class="carrinho-rodape">
+                <!-- Linha que exibe o rótulo e o valor total acumulado -->
+                <div class="total-linha">
+                    <!-- Texto indicativo do total -->
+                    <span>Total:</span>
+                    <!-- Valor total dinâmico atualizado via JavaScript -->
+                    <strong id="valor-total">R$ 0,00</strong>
+                <!-- Fecha a linha do total -->
+                </div>
+                <!-- Botão para concluir e finalizar o pedido -->
+                <button id="btn-finalizar" class="btn btn-primario btn-bloco">Finalizar Pedido</button>
+            <!-- Fecha o rodapé do carrinho -->
+            </div>
+        <!-- Fecha o conteúdo do modal do carrinho -->
+        </div>
+    <!-- Fecha o painel lateral do carrinho -->
+    </aside>
+
+    <!-- Rodapé -->
+    <!-- Inicia o rodapé institucional do site -->
+    <footer class="rodape">
+        <!-- Container em grade que organiza as colunas de informações do rodapé -->
+        <div class="container rodape-grid">
+            <!-- Primeira coluna: resumo da empresa -->
+            <div>
+                <!-- Título da coluna da empresa -->
+                <h4>TKL Serviços</h4>
+                <!-- Breve descrição da atuação da empresa -->
+                <p>Manutenção predial, residencial e loja de equipamentos.</p>
+            <!-- Fecha a primeira coluna -->
+            </div>
+            <!-- Segunda coluna: horários de funcionamento -->
+            <div>
+                <!-- Título da coluna de atendimento -->
+                <h4>Atendimento</h4>
+                <!-- Horário comercial -->
+                <p>Segunda a Sábado: 08h às 19h</p>
+                <!-- Informação sobre plantão de emergência -->
+                <p>Plantão Emergencial 24h</p>
+            <!-- Fecha a segunda coluna -->
+            </div>
+            <!-- Terceira coluna: canais de contato -->
+            <div>
+                <!-- Título da coluna de contato -->
+                <h4>Contato</h4>
+                <!-- Número de telefone da empresa -->
+                <p>Telefone: (11) 2222-1000</p>
+                <!-- Endereço de e-mail da empresa -->
+                <p>E-mail: contato@tklservicos.com.br</p>
+            <!-- Fecha a terceira coluna -->
+            </div>
+        <!-- Fecha a grade do rodapé -->
+        </div>
+        <!-- Barra inferior de direitos autorais (copyright) -->
+        <div class="rodape-copy">
+            <!-- Texto de copyright com o ano e nome da empresa -->
+            <p>&copy; 2026 TKL Serviços. Todos os direitos reservados.</p>
+        <!-- Fecha a barra de copyright -->
+        </div>
+    <!-- Fecha o rodapé do site -->
+    </footer>
+
+    <!-- Importação do arquivo JavaScript -->
+    <!-- Carrega o arquivo externo de scripts JavaScript responsável pela interatividade da página -->
+    <script src="script.js"></script>
+<!-- Fecha o corpo do documento -->
+</body>
+<!-- Fecha o elemento raiz do documento HTML -->
+</html>

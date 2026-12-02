@@ -1,0 +1,128 @@
+Atue como um desenvolvedor web especialista em HTML, CSS e JavaScript, com experiência na criação de sites modernos, simples, bonitos e responsivos.
+
+Crie um site completo e funcional com as seguintes descrições:
+
+Tema do site: Pizzaria
+Nome do site: Mario' s Brother' s 
+Público-alvo: Amantes de pizza
+Objetivo do site: Mostrar nossa empresa e nossos produtos e servir de loja virtual.
+
+Utilizando exclusivamente:
+
+- HTML5 para estruturar o conteúdo.
+- CSS3 para definir cores, fontes, tamanhos, espaçamentos e aparência visual.
+- JavaScript para adicionar interatividade e funcionalidades.
+
+O site deverá conter:
+
+- Cabeçalho com o nome ou logotipo do site.
+- Menu de navegação.
+- Página principal com título e apresentação do tema.
+- Pelo menos três seções com conteúdos relacionados ao assunto.
+- Imagens relacionadas ao tema, quando apropriado.
+- Botões ou elementos interativos.
+- Rodapé com informações básicas.
+
+Crie um visual moderno, organizado e agradável.
+
+Utilize:
+- Cores que combinem com o tema.
+- Fontes de fácil leitura.
+- Botões com efeitos ao passar o mouse.
+- Layout organizado e responsivo, adaptado para computadores e celulares.
+- Espaçamentos adequados entre os elementos.
+
+Implemente pelo menos três funcionalidades interativas relacionadas ao tema do site.
+
+Exemplos:
+- Botão que exibe uma mensagem.
+- Menu interativo.
+- Formulário com validação.
+- Galeria de imagens.
+- Botão para alterar o conteúdo exibido.
+- Calculadora ou simulador simples.
+
+Crie três arquivos separados:
+
+1. `index.html` – responsável pela estrutura do site.
+2. `style.css` – responsável pela aparência e formatação.
+3. `script.js` – responsável pelas funcionalidades e interações.
+
+O HTML deverá importar corretamente o CSS e o JavaScript.
+
+- Escreva códigos simples, organizados e com comentários explicativos.
+- Não utilize frameworks ou bibliotecas externas.
+- Não utilize Python ou outras linguagens.
+- Não crie funcionalidades que dependam de banco de dados ou servidor.
+- Todas as funcionalidades deverão funcionar localmente no navegador.
+
+Atue como um desenvolvedor web especialista em HTML, CSS e JavaScript, com experiência na criação de sites modernos, simples, bonitos e responsivos.
+
+Crie um site completo e funcional com as seguintes descrições:
+
+Tema do site: [ESCREVA AQUI SOBRE O QUE SERÁ SEU SITE]
+Nome do site: [INFORME O NOME DO SITE]
+Público-alvo: [INFORME QUEM ACESSARÁ O SITE]
+Objetivo do site: Mostrar nossa empresa e nossos produtos e servir de loja virtual.
+
+Utilizando exclusivamente:
+
+- HTML5 para estruturar o conteúdo.
+- CSS3 para definir cores, fontes, tamanhos, espaçamentos e aparência visual.
+- JavaScript para adicionar interatividade e funcionalidades.
+
+O site deverá conter:
+
+- Cabeçalho com o nome ou logotipo do site.
+- Menu de navegação.
+- Página principal com título e apresentação do tema.
+- Pelo menos três seções com conteúdos relacionados ao assunto.
+- Imagens relacionadas ao tema, quando apropriado.
+- Botões ou elementos interativos.
+- Rodapé com informações básicas.
+
+Crie um visual moderno, organizado e agradável.
+
+Utilize:
+- Cores que combinem com o tema.
+- Fontes de fácil leitura.
+- Botões com efeitos ao passar o mouse.
+- Layout organizado e responsivo, adaptado para computadores e celulares.
+- Espaçamentos adequados entre os elementos.
+
+Implemente pelo menos três funcionalidades interativas relacionadas ao tema do site.
+
+Exemplos:
+- Botão que exibe uma mensagem.
+- Menu interativo.
+- Formulário com validação.
+- Galeria de imagens.
+- Botão para alterar o conteúdo exibido.
+- Calculadora ou simulador simples.
+
+Crie três arquivos separados:
+
+1. `index.html` – responsável pela estrutura do site.
+2. `style.css` – responsável pela aparência e formatação.
+3. `script.js` – responsável pelas funcionalidades e interações.
+
+O HTML deverá importar corretamente o CSS e o JavaScript.
+
+- Escreva códigos simples, organizados e com comentários explicativos.
+- Não utilize frameworks ou bibliotecas externas.
+- Não utilize Python ou outras linguagens.
+- Não crie funcionalidades que dependam de banco de dados ou servidor.
+- Todas as funcionalidades deverão funcionar localmente no navegador.
+
+
+
+
+
+
+
+
+
+
+
+
+
